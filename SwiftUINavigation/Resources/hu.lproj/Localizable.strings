@@ -1,0 +1,66 @@
+/* 
+  Localizable.strings
+  Hungarian (hu)
+*/
+
+// MARK: - Tab Bar
+"tab.dashboard" = "Kezdőlap";
+"tab.settings" = "Beállítások";
+
+// MARK: - Dashboard
+"dashboard.title" = "Kezdőlap";
+"dashboard.flows.title" = "Elérhető folyamatok";
+"dashboard.flow.onboarding" = "Bevezetés";
+"dashboard.flow.onboarding.description" = "Profil beállítás befejezése";
+"dashboard.flow.purchase" = "Vásárlás";
+"dashboard.flow.purchase.description" = "Termékek böngészése és vásárlása";
+
+// MARK: - Settings
+"settings.title" = "Beállítások";
+"settings.appearance.title" = "Megjelenés";
+"settings.appearance.mode" = "Színmód";
+"settings.appearance.light" = "Világos";
+"settings.appearance.dark" = "Sötét";
+"settings.appearance.auto" = "Automatikus";
+"settings.language.title" = "Nyelv";
+"settings.language.select" = "Válassz nyelvet";
+
+// MARK: - Onboarding Flow
+"onboarding.welcome.title" = "Üdvözlünk!";
+"onboarding.welcome.subtitle" = "Kezdjük el a beállítást";
+"onboarding.welcome.continue" = "Kezdés";
+
+"onboarding.profile.title" = "Profil létrehozása";
+"onboarding.profile.subtitle" = "Mesélj magadról";
+"onboarding.profile.name" = "Neved";
+"onboarding.profile.continue" = "Tovább";
+
+"onboarding.preferences.title" = "Beállítások";
+"onboarding.preferences.subtitle" = "Testreszabás";
+"onboarding.preferences.notifications" = "Értesítések engedélyezése";
+"onboarding.preferences.continue" = "Tovább";
+
+"onboarding.complete.title" = "Kész!";
+"onboarding.complete.subtitle" = "Készen állsz a kezdésre";
+"onboarding.complete.finish" = "Befejezés";
+
+// MARK: - Purchase Flow
+"purchase.product.title" = "Termékek";
+"purchase.product.subtitle" = "Válassz egy terméket";
+"purchase.product.select" = "Kiválaszt";
+
+"purchase.cart.title" = "Kosár";
+"purchase.cart.subtitle" = "Választásod áttekintése";
+"purchase.cart.item" = "Kiválasztott termék";
+"purchase.cart.checkout" = "Tovább a fizetéshez";
+
+"purchase.checkout.title" = "Fizetés";
+"purchase.checkout.subtitle" = "Vásárlás befejezése";
+"purchase.checkout.complete" = "Vásárlás véglegesítése";
+"purchase.checkout.success" = "Sikeres vásárlás!";
+
+// MARK: - Common
+"common.back" = "Vissza";
+"common.next" = "Tovább";
+"common.cancel" = "Mégse";
+"common.done" = "Kész";

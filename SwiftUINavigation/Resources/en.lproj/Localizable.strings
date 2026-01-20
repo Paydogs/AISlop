@@ -1,0 +1,66 @@
+/* 
+  Localizable.strings
+  English (en)
+*/
+
+// MARK: - Tab Bar
+"tab.dashboard" = "Dashboard";
+"tab.settings" = "Settings";
+
+// MARK: - Dashboard
+"dashboard.title" = "Dashboard";
+"dashboard.flows.title" = "Available Flows";
+"dashboard.flow.onboarding" = "Onboarding Flow";
+"dashboard.flow.onboarding.description" = "Complete your profile setup";
+"dashboard.flow.purchase" = "Purchase Flow";
+"dashboard.flow.purchase.description" = "Browse and buy products";
+
+// MARK: - Settings
+"settings.title" = "Settings";
+"settings.appearance.title" = "Appearance";
+"settings.appearance.mode" = "Color Mode";
+"settings.appearance.light" = "Light";
+"settings.appearance.dark" = "Dark";
+"settings.appearance.auto" = "Auto";
+"settings.language.title" = "Language";
+"settings.language.select" = "Select Language";
+
+// MARK: - Onboarding Flow
+"onboarding.welcome.title" = "Welcome!";
+"onboarding.welcome.subtitle" = "Let's get you started";
+"onboarding.welcome.continue" = "Get Started";
+
+"onboarding.profile.title" = "Create Profile";
+"onboarding.profile.subtitle" = "Tell us about yourself";
+"onboarding.profile.name" = "Your Name";
+"onboarding.profile.continue" = "Continue";
+
+"onboarding.preferences.title" = "Preferences";
+"onboarding.preferences.subtitle" = "Customize your experience";
+"onboarding.preferences.notifications" = "Enable Notifications";
+"onboarding.preferences.continue" = "Continue";
+
+"onboarding.complete.title" = "All Done!";
+"onboarding.complete.subtitle" = "You're ready to start";
+"onboarding.complete.finish" = "Finish";
+
+// MARK: - Purchase Flow
+"purchase.product.title" = "Products";
+"purchase.product.subtitle" = "Choose a product";
+"purchase.product.select" = "Select";
+
+"purchase.cart.title" = "Your Cart";
+"purchase.cart.subtitle" = "Review your selection";
+"purchase.cart.item" = "Selected Item";
+"purchase.cart.checkout" = "Proceed to Checkout";
+
+"purchase.checkout.title" = "Checkout";
+"purchase.checkout.subtitle" = "Complete your purchase";
+"purchase.checkout.complete" = "Complete Purchase";
+"purchase.checkout.success" = "Purchase Complete!";
+
+// MARK: - Common
+"common.back" = "Back";
+"common.next" = "Next";
+"common.cancel" = "Cancel";
+"common.done" = "Done";
